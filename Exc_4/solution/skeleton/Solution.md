@@ -200,7 +200,7 @@ docker logs orderservice
 
 **Check the result**
 
-`GET /api/menu` (via Swagger at `http://localhost:3000/openapi/index.html`):
+`GET /api/menu` 
 
 ```json
 [
